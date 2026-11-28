@@ -93,13 +93,13 @@
 
 | 에셋 | 라이선스 | 지정 크레딧 |
 |---|---|---|
-| [Mixamo](https://www.mixamo.com) | Adobe Mixamo 약관 — 게임 빌드에 넣어 상업 출시 가능, 표기 불필요, 원본 파일 배포·판매·ML 학습 금지. 애니… |  |
+| [Mixamo](https://www.mixamo.com) | Adobe Mixamo 약관 — 게임 빌드에 넣어 상업 출시 가능, 표기 불필요, 원본 파일 배포·판매·ML 학습 금지. |  |
 
 ### standout7
 
 | 에셋 | 라이선스 | 지정 크레딧 |
 |---|---|---|
-| [LOWPO: Goblin Assets – Low Poly Fantasy 3D Assets for Games](https://standout7.itch.io/goblin-lowpoly-assets) | Standout 7 Game Asset License (상업 OK·크레딧 불필요, 재배포·재판매·AI 학습 금지; itch 위… |  |
+| [LOWPO: Goblin Assets – Low Poly Fantasy 3D Assets for Games](https://standout7.itch.io/goblin-lowpoly-assets) | Standout 7 Game Asset License (상업 OK·크레딧 불필요, 재배포·재판매·AI 학습 금지) |  |
 
 ### Unity Asset Store
 
@@ -113,7 +113,6 @@
 | [Lowpoly Orc Warrior](https://assetstore.unity.com/packages/3d/characters/humanoids/lowpoly-orc-warrior-61862) | Unity Asset Store standard EULA |  |
 | [Mini Legion Footman PBR HP Polyart](https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/mini-legion-footman-pbr-hp-polyart-86576) | Unity Asset Store standard EULA |  |
 | [Mini Legion Lich PBR HP Polyart](https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/mini-legion-lich-pbr-hp-polyart-91497) | Unity Asset Store standard EULA |  |
-
 | [RPG Monster Buddy PBR Polyart](https://assetstore.unity.com/packages/3d/characters/creatures/rpg-monster-buddy-pbr-polyart-253961) | Unity Asset Store standard EULA |  |
 | [RPG Monster Duo PBR Polyart](https://assetstore.unity.com/packages/3d/characters/creatures/rpg-monster-duo-pbr-polyart-157762) | Unity Asset Store standard EULA |  |
 | [RPG Monster Partners PBR Polyart](https://assetstore.unity.com/packages/3d/characters/creatures/rpg-monster-partners-pbr-polyart-168251) | Unity Asset Store standard EULA |  |
