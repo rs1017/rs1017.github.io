@@ -23,7 +23,12 @@ export const siteConfig: SiteConfig = {
 };
 
 export const navBarConfig: NavBarConfig = {
-	links: [LinkPreset.Home, LinkPreset.Archive, LinkPreset.About],
+	links: [
+		LinkPreset.Home,
+		LinkPreset.Archive,
+		LinkPreset.About,
+		{ name: "에셋 출처", url: "/asset-credits/", external: false },
+	],
 };
 
 export const profileConfig: ProfileConfig = {
