@@ -28,6 +28,8 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{ name: "에셋 출처", url: "/asset-credits/", external: false },
+		{ name: "게임 위키", url: "/game-wikis/", external: false },
+		{ name: "게임 리뷰", url: "/game-reviews/", external: false },
 	],
 };
 

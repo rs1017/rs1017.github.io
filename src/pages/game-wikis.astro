@@ -1,0 +1,88 @@
+---
+import { getEntry, render } from "astro:content";
+import Markdown from "@components/misc/Markdown.astro";
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+
+const wikis = await getEntry("spec", "game-wikis");
+
+if (!wikis) {
+	throw new Error("Game wikis page content not found");
+}
+
+const { Content } = await render(wikis);
+---
+<MainGridLayout title="게임 위키 모음" description="장르별로 정리한 게임 위키 링크 모음입니다. 매월 1일에 갱신합니다.">
+    <article data-pagefind-body class="card-base w-full min-w-0 overflow-hidden px-6 md:px-9 py-6">
+        <Markdown class="game-wikis mt-2">
+            <Content />
+        </Markdown>
+        <script is:inline>
+        (() => {
+            // 위키 링크 클릭 수: 무료 공개 카운터(abacus.jasoncameron.dev)에 링크별 숫자만 저장한다. 개인 정보는 보내지 않는다.
+            const root = document.querySelector(".game-wikis");
+            if (!root || root.dataset.clickCounter) return;
+            root.dataset.clickCounter = "1";
+            const API = "https://abacus.jasoncameron.dev";
+            const NS = "naksugames-gamewikis-v1";
+            const links = [...root.querySelectorAll("td a[href^='http']")];
+            const keyOf = async (href) => {
+                const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(decodeURI(href)));
+                return "w" + [...new Uint8Array(buf)].slice(0, 10).map((b) => b.toString(16).padStart(2, "0")).join("");
+            };
+            const show = (badge, n) => { badge.textContent = `(${Number(n || 0).toLocaleString("ko-KR")})`; };
+            const queue = [];
+            let running = false;
+            const pump = async () => {
+                if (running) return;
+                running = true;
+                while (queue.length) {
+                    const [key, badge] = queue.shift();
+                    try {
+                        const r = await fetch(`${API}/get/${NS}/${key}`);
+                        show(badge, r.ok ? (await r.json()).value : 0);
+                    } catch { show(badge, 0); }
+                    await new Promise((res) => setTimeout(res, 400));
+                }
+                running = false;
+            };
+            const io = new IntersectionObserver((entries) => {
+                for (const e of entries) {
+                    if (!e.isIntersecting) continue;
+                    io.unobserve(e.target);
+                    queue.push([e.target.dataset.key, e.target]);
+                }
+                pump();
+            });
+            links.forEach(async (a) => {
+                a.target = "_blank";
+                a.rel = "noopener noreferrer";
+                const badge = document.createElement("span");
+                badge.className = "click-count";
+                badge.title = "클릭 수";
+                badge.textContent = "(·)";
+                a.after(badge);
+                badge.dataset.key = await keyOf(a.href);
+                io.observe(badge);
+                a.addEventListener("click", async () => {
+                    try {
+                        const r = await fetch(`${API}/hit/${NS}/${badge.dataset.key}`, { keepalive: true });
+                        if (r.ok) show(badge, (await r.json()).value);
+                    } catch {}
+                });
+            });
+        })();
+        </script>
+    </article>
+</MainGridLayout>
+
+<style is:global>
+    .game-wikis th, .game-wikis td {
+        overflow-wrap: anywhere;
+    }
+    .game-wikis .click-count {
+        margin-left: 0.2em;
+        font-size: 0.8em;
+        opacity: 0.6;
+        font-variant-numeric: tabular-nums;
+    }
+</style>

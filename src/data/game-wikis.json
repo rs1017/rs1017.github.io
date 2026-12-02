@@ -1,0 +1,1729 @@
+{
+ "updated": "2026-12-03",
+ "genres": [
+  {
+   "id": "collect-rpg",
+   "name": "수집형·모바일 RPG",
+   "games": [
+    {
+     "name": "원신",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/원신",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://genshin-impact.fandom.com/wiki/Genshin_Impact_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "붕괴: 스타레일",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/붕괴: 스타레일",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://honkai-star-rail.fandom.com/wiki/Honkai:_Star_Rail_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "블루 아카이브",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/블루 아카이브",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://bluearchive.wiki/wiki/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "승리의 여신: 니케",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/승리의 여신: 니케",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Home",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "서머너즈 워: 천공의 아레나",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/서머너즈 워: 천공의 아레나",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://summonerswar.fandom.com/wiki/Summoners_War:_Sky_Arena_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "젠레스 존 제로",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/젠레스 존 제로",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://zenless-zone-zero.fandom.com/wiki/Zenless_Zone_Zero_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "Fate/Grand Order",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Fate/Grand Order",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://fategrandorder.fandom.com/wiki/Fate/Grand_Order_Wikia",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "에픽세븐",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/에픽세븐",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "아카라이브 채널 위키",
+       "url": "https://arca.live/w/epic7/에픽세븐 채널",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 429 ",
+       "status": "unknown"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://epic-seven.fandom.com/wiki/Epic_Seven_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "명일방주",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/명일방주",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://arknights.wiki.gg/wiki/Arknights_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "우마무스메 프리티 더비",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/우마무스메 프리티 더비",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "트릭컬 리바이브",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/트릭컬 리바이브",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "세븐나이츠",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/세븐나이츠",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mmorpg",
+   "name": "MMORPG·온라인 RPG",
+   "games": [
+    {
+     "name": "메이플스토리",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/메이플스토리",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://maplestorywiki.net/w/MapleStory_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "로스트아크",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/로스트아크",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "던전앤파이터",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/던전앤파이터",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "월드 오브 워크래프트",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/월드 오브 워크래프트",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://warcraft.wiki.gg/wiki/Warcraft_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "리니지M",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/리니지M",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "파이널 판타지 XIV",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/파이널 판타지 XIV",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://ffxiv.consolegameswiki.com/wiki/FF14_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "검은사막",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/검은사막",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "마비노기",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/마비노기",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://wiki.mabinogiworld.com/view/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "action-rpg",
+   "name": "액션·오픈월드 RPG",
+   "games": [
+    {
+     "name": "엘든 링",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/엘든 링",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://eldenring.wiki.fextralife.com/Elden+Ring+Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "젤다의 전설 티어스 오브 더 킹덤",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/젤다의 전설 티어스 오브 더 킹덤",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://zeldawiki.wiki/wiki/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "발더스 게이트 3",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/발더스 게이트 3",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://bg3.wiki/wiki/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "몬스터 헌터 와일즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/몬스터 헌터 와일즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://monsterhunter.fandom.com/wiki/Monster_Hunter_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "더 위쳐 3: 와일드 헌트",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/더 위쳐 3: 와일드 헌트",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://witcher.fandom.com/wiki/Witcher_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "디아블로 IV",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/디아블로 IV",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://diablo.fandom.com/wiki/Diablo_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "패스 오브 엑자일 2",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/패스 오브 엑자일 2",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://www.poe2wiki.net/wiki/Path_of_Exile_2_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "다크 소울 III",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/다크 소울 3",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://darksouls3.wiki.fextralife.com/Dark+Souls+3+Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "P의 거짓",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/P의 거짓",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://liesofp.wiki.fextralife.com/Lies+of+P+Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jrpg",
+   "name": "JRPG·스토리 RPG",
+   "games": [
+    {
+     "name": "포켓몬스터 시리즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/포켓몬스터 시리즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://bulbapedia.bulbagarden.net/wiki/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 403 잠시만 기다리십시오…",
+       "status": "unknown"
+      }
+     ]
+    },
+    {
+     "name": "파이널 판타지 시리즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/파이널 판타지 시리즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "드래곤 퀘스트 시리즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/드래곤 퀘스트 시리즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://dragonquest.fandom.com/wiki/Dragon_Quest_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "페르소나 5",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/페르소나 5",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://megamitensei.fandom.com/wiki/Megami_Tensei_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "크로노 트리거",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/크로노 트리거",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://chrono.fandom.com/wiki/Chrono_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "파이어 엠블렘 시리즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/파이어 엠블렘 시리즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://fireemblemwiki.org/wiki/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strategy",
+   "name": "전략·시뮬레이션",
+   "games": [
+    {
+     "name": "스타크래프트",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/스타크래프트",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://liquipedia.net/starcraft/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "문명 VI",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/문명 6",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://civilization.fandom.com/wiki/Civilization_Games_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "림월드",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/림월드",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://rimworldwiki.com/wiki/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "팩토리오",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Factorio",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://wiki.factorio.com/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "하츠 오브 아이언 IV",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Hearts of Iron IV",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://hoi4.paradoxwikis.com/Hearts_of_Iron_4_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "크루세이더 킹즈 III",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Crusader Kings III",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://ck3.paradoxwikis.com/Crusader_Kings_III_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "스텔라리스",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Stellaris",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://stellaris.paradoxwikis.com/Stellaris_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "시티즈: 스카이라인",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/시티즈: 스카이라인",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://skylines.paradoxwikis.com/Cities:_Skylines_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aos-fighting",
+   "name": "AOS·대전·카드",
+   "games": [
+    {
+     "name": "리그 오브 레전드",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/리그 오브 레전드",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://wiki.leagueoflegends.com/en-us/",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "전략적 팀 전투",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/전략적 팀 전투",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "도타 2",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/도타 2",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://liquipedia.net/dota2/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "하스스톤",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/하스스톤",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://hearthstone.wiki.gg/wiki/Hearthstone_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "철권 8",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/철권 8",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://tekken.fandom.com/wiki/Tekken_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "스트리트 파이터 6",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/스트리트 파이터 6",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://streetfighter.fandom.com/wiki/Street_Fighter_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shooter",
+   "name": "슈팅·FPS",
+   "games": [
+    {
+     "name": "배틀그라운드",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/배틀그라운드",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://pubg.fandom.com/wiki/PLAYERUNKNOWNS_BATTLEGROUNDS_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "발로란트",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/발로란트",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://valorant.fandom.com/wiki/VALORANT_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "오버워치 2",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/오버워치 2",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://overwatch.fandom.com/wiki/Overwatch_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "카운터스트라이크 2",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/카운터 스트라이크 2",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://liquipedia.net/counterstrike/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "에이펙스 레전드",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/에이펙스 레전드",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://apexlegends.fandom.com/wiki/Apex_Legends_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "헬다이버즈 2",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/헬다이버즈 2",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://helldivers.wiki.gg/wiki/Helldivers_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "데스티니 가디언즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/데스티니 가디언즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://www.destinypedia.com/Main_Page",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sandbox-indie",
+   "name": "샌드박스·생존·인디",
+   "games": [
+    {
+     "name": "마인크래프트",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/마인크래프트",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://minecraft.wiki/w/Minecraft_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "테라리아",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/테라리아",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://terraria.wiki.gg/wiki/Terraria_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "스타듀 밸리",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/스타듀 밸리",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "공식 위키",
+       "url": "https://stardewvalleywiki.com/Stardew_Valley_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "팰월드",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/팰월드",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://palworld.wiki.gg/wiki/Palworld_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "할로우 나이트",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/할로우 나이트",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "커뮤니티 위키",
+       "url": "https://hollowknight.wiki/w/Hollow_Knight_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "발헤임",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/발헤임",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://valheim.fandom.com/wiki/Valheim_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "돈 스타브 투게더",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/돈 스타브 투게더",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://dontstarve.wiki.gg/wiki/Don%27t_Starve_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "하데스",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Hades(게임)",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://hades.fandom.com/wiki/Hades_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "슬레이 더 스파이어",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Slay the Spire",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://slay-the-spire.fandom.com/wiki/Slay_the_Spire_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "뱀파이어 서바이버즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/Vampire Survivors",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://vampire-survivors.fandom.com/wiki/Vampire_Survivors_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casual-idle",
+   "name": "캐주얼·방치·모바일 전략",
+   "games": [
+    {
+     "name": "클래시 오브 클랜",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/클래시 오브 클랜",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://clashofclans.fandom.com/wiki/Clash_of_Clans_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "브롤스타즈",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/브롤스타즈",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://brawlstars.fandom.com/wiki/Brawl_Stars_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "클래시 로얄",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/클래시 로얄",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://clashroyale.fandom.com/wiki/Clash_Royale_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "쿠키런: 킹덤",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/쿠키런: 킹덤",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://cookierunkingdom.fandom.com/wiki/Cookie_Run:_Kingdom_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "포켓몬 GO",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/포켓몬 GO",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://pokemongo.fandom.com/wiki/Pok%C3%A9mon_GO_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "name": "AFK 아레나",
+     "added": "2026-12-03",
+     "links": [
+      {
+       "label": "나무위키",
+       "url": "https://namu.wiki/w/AFK 아레나",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "browser 200",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      },
+      {
+       "label": "팬 위키",
+       "url": "https://afk-arena.fandom.com/wiki/AFK_Arena_Wiki",
+       "added": "2026-12-03",
+       "checked": "2026-12-03",
+       "last_result": "api",
+       "status": "ok",
+       "last_ok": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-12-03",
+   "note": "목록 처음 만듦",
+   "added": 72
+  }
+ ]
+}
