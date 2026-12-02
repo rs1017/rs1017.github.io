@@ -1,0 +1,26 @@
+---
+import { getEntry, render } from "astro:content";
+import Markdown from "@components/misc/Markdown.astro";
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+
+const refs = await getEntry("spec", "anim-references");
+
+if (!refs) {
+	throw new Error("Anim references page content not found");
+}
+
+const { Content } = await render(refs);
+---
+<MainGridLayout title="2D 애니 레퍼런스" description="2D 스켈레톤 애니메이션 검수용 샘플을 구할 수 있는 곳 모음입니다.">
+    <article data-pagefind-body class="card-base w-full min-w-0 overflow-hidden px-6 md:px-9 py-6">
+        <Markdown class="anim-references mt-2">
+            <Content />
+        </Markdown>
+    </article>
+</MainGridLayout>
+
+<style is:global>
+    .anim-references th, .anim-references td {
+        overflow-wrap: anywhere;
+    }
+</style>
